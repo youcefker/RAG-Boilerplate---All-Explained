@@ -1,0 +1,13 @@
+{"question": "How long must the end-of-studies internship last?", "source": "internship_guide.txt", "must_contain": "between 20 and 26 weeks"}
+{"question": "When do I need to sign the tripartite agreement before starting?", "source": "internship_guide.txt", "must_contain": "at least 15 days before"}
+{"question": "Can an intern work from home?", "source": "internship_guide.txt", "must_contain": "at most 2 days per week"}
+{"question": "How is the final internship graded?", "source": "internship_guide.txt", "must_contain": "oral defense (30%)"}
+{"question": "What is the maximum grade after a retake exam?", "source": "academic_regulations.md", "must_contain": "capped at 12/20"}
+{"question": "How many credits do I need to move to the next year?", "source": "academic_regulations.md", "must_contain": "at least 54 of the 60 credits"}
+{"question": "What happens if I miss classes without a valid reason?", "source": "academic_regulations.md", "must_contain": "three unjustified absences"}
+{"question": "Is using ChatGPT for an assignment without saying so allowed?", "source": "academic_regulations.md", "must_contain": "without declaring it"}
+{"question": "How much does a year cost for a non-European student?", "source": "scholarships_and_fees.pdf", "must_contain": "4,200 euros"}
+{"question": "Who can get a merit scholarship?", "source": "scholarships_and_fees.pdf", "must_contain": "at least 15/20"}
+{"question": "Can I get my money back if I quit the school in November?", "source": "scholarships_and_fees.pdf", "must_contain": "before October 31"}
+{"question": "Which program and year is student S003 in?", "source": "students.csv", "must_contain": "student_id: S003"}
+{"question": "Who is the advisor of Nour Kaci?", "source": "students.csv", "must_contain": "name: Nour Kaci"}

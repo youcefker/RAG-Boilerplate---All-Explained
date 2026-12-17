@@ -1,0 +1,17 @@
+Internship Guide, Example School of Engineering (practice dataset, fictional)
+
+Every student completes two internships during the degree: a technician internship at the end of the second year and an end-of-studies internship in the third year.
+
+Duration. The technician internship lasts at least 8 weeks. The end-of-studies internship lasts between 20 and 26 weeks. An internship longer than 8 weeks must be paid, following French regulations on internship stipends.
+
+Internship agreement. No internship can start without a signed tripartite agreement between the student, the host company and the school. The agreement must be signed by all parties at least 15 days before the start date. Agreements are created on the internship platform and validated by the internship office.
+
+Remote work. Remote work is allowed for at most 2 days per week, and only if the company tutor agrees in writing.
+
+Internships abroad. Internships abroad are encouraged. Students must declare their trip on the school's travel register and check that their health insurance covers the host country. Some regions offer mobility grants: the application must be submitted before the internship starts.
+
+Supervision. Each intern has a company tutor and an academic tutor from the school. The academic tutor contacts the company at least once during the internship, usually in the middle of the period.
+
+Evaluation. The end-of-studies internship is evaluated with a written report (40% of the grade), an oral defense (30%) and the company tutor's assessment (30%). The report must be submitted on the platform one week before the defense. The defense lasts 30 minutes: 20 minutes of presentation and 10 minutes of questions.
+
+Problems during the internship. If the internship goes badly (unsafe conditions, tasks unrelated to the agreement, conflict), the student must contact the academic tutor immediately. The school can end the agreement early if needed.

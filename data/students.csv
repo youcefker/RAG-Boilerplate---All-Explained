@@ -1,0 +1,13 @@
+student_id,name,program,year,gpa,internship_status,scholarship,advisor
+S001,Lina Moreau,Data & AI,3,15.2,In progress,yes,Dr Martin
+S002,Hugo Bernard,Computer Science,2,12.8,Not started,no,Dr Petit
+S003,Sara Haddad,Data & AI,2,16.1,Agreement signed,yes,Dr Martin
+S004,Tom Leroy,Mechanical Engineering,1,11.4,Not started,no,Dr Garcia
+S005,Yasmine Benali,Computer Science,3,14.7,In progress,no,Dr Petit
+S006,Lucas Fontaine,Mechanical Engineering,3,10.9,Completed,yes,Dr Garcia
+S007,Emma Rousseau,Data & AI,1,13.5,Not started,no,Dr Martin
+S008,Adam Mercier,Computer Science,1,9.8,Not started,yes,Dr Petit
+S009,Chloe Durand,Mechanical Engineering,2,12.2,Agreement signed,no,Dr Garcia
+S010,Nour Kaci,Data & AI,3,17.0,Completed,yes,Dr Martin
+S011,Paul Lambert,Computer Science,2,11.9,Not started,no,Dr Petit
+S012,Ines Girard,Mechanical Engineering,1,14.1,Not started,no,Dr Garcia
